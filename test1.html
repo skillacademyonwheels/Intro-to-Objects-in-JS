@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <p id="demo"></p>
+
+    <script>
+
+        function product() {
+
+            var multiply = 1;
+
+            for(let i = 0; i<arguments.length; i++) {
+                multiply *= arguments[i];
+            }
+            return multiply;
+        }
+
+        document.getElementById("demo").innerHTML = "The Product of all the arguments is: " + product(12,23,34,45,56,23,3,45);
+    </script>
+
+</body>
+</html>
